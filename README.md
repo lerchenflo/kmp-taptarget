@@ -89,10 +89,10 @@ TapTargetHost(controller = rememberTapTargetController(tour = myTour)) {
 
 | Item                  | Version / value                                                     |
 |-----------------------|---------------------------------------------------------------------|
-| Kotlin                | 2.4.20 or newer                                                     |
-| Compose Multiplatform | 1.12.1 or newer                                                     |
-| material3             | `org.jetbrains.compose.material3:material3` 1.12.0-alpha03 or newer |
-| Android               | minSdk 24, compileSdk 37                                            |
+| Kotlin                | 2.4.21 or newer                                                     |
+| Compose Multiplatform | 1.13.0 or newer                                                     |
+| material3             | `org.jetbrains.compose.material3:material3` 1.13.0 or newer         |
+| Android               | minSdk 24, compileSdk 37.2                                          |
 | iOS                   | `iosArm64`, `iosSimulatorArm64` (no `iosX64`)                       |
 | Desktop               | JVM 11 or newer                                                     |
 
@@ -117,12 +117,12 @@ dependencyResolutionManagement {
 }
 ```
 
-**2. Add the version** to `gradle/libs.versions.toml`. The latest version is `1.2.2`, see the
+**2. Add the version** to `gradle/libs.versions.toml`. The latest version is `1.2.3`, see the
 [changelog](#changelog) and the [tags page](https://github.com/lerchenflo/kmp-taptarget/tags):
 
 ```toml
 [versions]
-kmpTaptarget = "1.2.2"
+kmpTaptarget = "1.2.3"
 
 [libraries]
 kmp-taptarget = { module = "com.github.lerchenflo.kmp-taptarget:kmp-taptarget", version.ref = "kmpTaptarget" }
@@ -976,6 +976,10 @@ enum class FreeRoamBarPosition { Top, Center, Bottom }
 ```
 
 ## Changelog
+
+### 1.2.3
+- Built against Kotlin 2.4.21, Compose Multiplatform 1.13.0 and material3 1.13.0; compileSdk 37.2. No API
+  or behavior changes.
 
 ### 1.2.2
 - Steps on the tour's controls (`TourControls.SKIP_TOUR` / `SKIP_SECTION`) use the full spotlight

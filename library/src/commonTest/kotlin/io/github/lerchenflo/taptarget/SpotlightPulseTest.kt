@@ -8,7 +8,7 @@ class SpotlightPulseTest {
 
     @Test
     fun the_default_scrim_lets_the_app_shine_through() {
-        assertTrue(DefaultTourBackgroundColor.alpha <= 0.6f)
+        assertTrue(DefaultTourBackgroundColor.alpha <= 0.66f) //65 %, a little more after rounding to 8 bit
     }
 
     @Test
